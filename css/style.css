@@ -1,0 +1,45 @@
+small,
+input::placeholder,
+p {
+  color: #bfc1c8 !important;
+}
+ul li a:hover {
+  color: #03a0d9 !important;
+  border: 5px #03a0d9 solid;
+  border-radius: 20px;
+}
+ul li .active {
+  color: #03a0d9 !important;
+  border: 5px #03a0d9 solid;
+  border-radius: 20px;
+}
+.container {
+  height: 50vh;
+}
+.news {
+  background-image: url(../images/banner.png);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+.inner {
+  background-color: #212529;
+  height: 50vh;
+}
+.icons i {
+  color: #03a0d9;
+  background-color: black;
+}
+.icons i:hover {
+  color: white;
+  background-color: #03a0d9;
+  cursor: pointer;
+  transition: 0.5s;
+}
+footer {
+  background-color: #262936;
+}
+.card {
+  background-color: #262936;
+  color: white !important;
+}
